@@ -37,6 +37,39 @@
 <script src="assets/soylumap/animated.js"></script>
 <script src="assets/soylumap/worldLow.js"></script>
 <script src="assets/js/map.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Geographic Centers of All Countries",
+  "description": "Area-weighted centroids of 195 sovereign countries, computed on WGS84 ellipsoid using Natural Earth and GADM 4.1 boundary data. Includes Google Maps, OpenStreetMap and Apple Maps links for each country.",
+  "url": "https://middleofcountries.github.io",
+  "license": "https://middleofcountries.github.io/license.html",
+  "creator": {
+    "@type": "Person",
+    "name": "Mustafa Soylu",
+    "url": "https://middleofcountries.github.io"
+  },
+  "dateCreated": "2008",
+  "dateModified": "2025",
+  "keywords": ["geographic center", "country centroid", "WGS84", "coordinates", "world countries", "geographic midpoint", "cartography", "GIS"],
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://raw.githubusercontent.com/middleofcountries/middleofcountries.github.io/main/data.json"
+  },
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "World"
+  },
+  "variableMeasured": [
+    {"@type": "PropertyValue", "name": "latitude",  "description": "Geographic centroid latitude in decimal degrees (WGS84)"},
+    {"@type": "PropertyValue", "name": "longitude", "description": "Geographic centroid longitude in decimal degrees (WGS84)"}
+  ]
+}
+</script>
+
 </head>
 <body>
 
@@ -176,6 +209,242 @@ function sstrip_share(platform) {
       <a href="docs.html" data-lang="footer.docs">Documentation</a>
     </div>
   </div>
+
+<!-- ===== JSON DOWNLOAD SECTION ===== -->
+<section class="json-download-section" id="dataset">
+  <div class="json-download-inner">
+    <div class="json-download-left">
+      <div class="json-badge">OPEN DATA</div>
+      <h2 class="json-title" data-lang="download.title">Download Complete Dataset</h2>
+      <p class="json-desc" data-lang="download.desc">
+        All 195 country geographic centers in a single JSON file.
+        Includes coordinates, map links, and full academic metadata.
+      </p>
+      <div class="json-stats">
+        <span class="json-stat"><strong>195</strong> countries</span>
+        <span class="json-stat-sep">·</span>
+        <span class="json-stat"><strong>WGS84</strong> coordinates</span>
+        <span class="json-stat-sep">·</span>
+        <span class="json-stat"><strong>6</strong> decimal precision</span>
+        <span class="json-stat-sep">·</span>
+        <span class="json-stat"><strong>Free</strong> academic use</span>
+      </div>
+      <div class="json-buttons">
+        <a class="json-btn-primary"
+           href="https://raw.githubusercontent.com/middleofcountries/middleofcountries.github.io/main/data.json"
+           download="middleofcountries-data.json"
+           target="_blank" rel="noopener">
+          ⬇ Download data.json
+        </a>
+        <a class="json-btn-secondary"
+           href="https://github.com/middleofcountries/middleofcountries.github.io"
+           target="_blank" rel="noopener">
+          GitHub Repository
+        </a>
+      </div>
+      <p class="json-license" data-lang="download.license">
+        Free for academic, educational and non-commercial use · Attribution required
+      </p>
+    </div>
+    <div class="json-download-right">
+      <div class="json-code-block">
+        <div class="json-code-header">
+          <span class="json-code-dot red"></span>
+          <span class="json-code-dot yellow"></span>
+          <span class="json-code-dot green"></span>
+          <span class="json-code-lang">data.json</span>
+        </div>
+        <pre class="json-code-body"><code>{
+  "_metadata": {
+    "title": "Geographic Centers of All Countries",
+    "coverage": "195 sovereign states",
+    "coordinate_system": "WGS84 (EPSG:4326)",
+    "precision": "6 decimal degrees"
+  },
+  "countries": [
+    {
+      "name": "Turkey",
+      "latitude": 39.245472,
+      "longitude": 35.487361,
+      "maps": {
+        "google": "https://maps.google.com/...",
+        "openstreetmap": "https://osm.org/...",
+        "apple": "https://maps.apple.com/..."
+      }
+    },
+    <span style="color:#888">// ... 194 more countries</span>
+  ]
+}</code></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.json-download-section {
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 50%, #0d1117 100%);
+  border-top: 1px solid #21262d;
+  border-bottom: 1px solid #21262d;
+  padding: 56px 24px;
+}
+.json-download-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.json-badge {
+  display: inline-block;
+  background: rgba(88, 166, 255, 0.15);
+  border: 1px solid rgba(88, 166, 255, 0.3);
+  color: #58a6ff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+.json-title {
+  color: #f0f6fc;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 800;
+  margin: 0 0 12px;
+  line-height: 1.2;
+}
+.json-desc {
+  color: #8b949e;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+.json-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.json-stat {
+  color: #e6edf3;
+  font-size: 0.875rem;
+}
+.json-stat strong {
+  color: #58a6ff;
+}
+.json-stat-sep {
+  color: #30363d;
+}
+.json-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.json-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #58a6ff;
+  color: #0d1117;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.json-btn-primary:hover { background: #79c0ff; }
+.json-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 1px solid #30363d;
+  color: #e6edf3;
+  font-size: 0.9rem;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: border-color 0.15s;
+}
+.json-btn-secondary:hover { border-color: #58a6ff; color: #58a6ff; }
+.json-license {
+  color: #6e7681;
+  font-size: 0.78rem;
+  margin: 0;
+}
+.json-code-block {
+  background: #0d1117;
+  border: 1px solid #21262d;
+  border-radius: 10px;
+  overflow: hidden;
+  font-family: 'Consolas','Monaco',monospace;
+}
+.json-code-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  background: #161b22;
+  border-bottom: 1px solid #21262d;
+}
+.json-code-dot {
+  width: 10px; height: 10px; border-radius: 50%;
+}
+.json-code-dot.red    { background: #f85149; }
+.json-code-dot.yellow { background: #d29922; }
+.json-code-dot.green  { background: #3fb950; }
+.json-code-lang {
+  margin-left: auto;
+  color: #6e7681;
+  font-size: 0.75rem;
+}
+.json-code-body {
+  margin: 0;
+  padding: 20px;
+  color: #e6edf3;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  overflow-x: auto;
+}
+.json-code-body code {
+  color: #79c0ff;
+}
+@media (max-width: 768px) {
+  .json-download-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .json-download-right { display: none; }
+}
+/* Light mode */
+[data-theme="light"] .json-download-section {
+  background: #f6f8fa;
+  border-color: #d0d7de;
+}
+[data-theme="light"] .json-title { color: #1f2328; }
+[data-theme="light"] .json-desc { color: #636c76; }
+[data-theme="light"] .json-stat { color: #1f2328; }
+[data-theme="light"] .json-stat-sep { color: #d0d7de; }
+[data-theme="light"] .json-code-block {
+  background: #fff;
+  border-color: #d0d7de;
+}
+[data-theme="light"] .json-code-header { background: #f6f8fa; border-color: #d0d7de; }
+[data-theme="light"] .json-code-body { color: #1f2328; }
+[data-theme="light"] .json-code-body code { color: #0550ae; }
+[data-theme="light"] .json-btn-secondary { border-color: #d0d7de; color: #1f2328; }
+[data-theme="light"] .json-license { color: #9198a1; }
+[data-theme="light"] .json-badge {
+  background: rgba(5, 80, 174, 0.1);
+  border-color: rgba(5, 80, 174, 0.3);
+  color: #0550ae;
+}
+</style>
+
 </footer>
 
 <!-- MAP + Country List Scripts -->
