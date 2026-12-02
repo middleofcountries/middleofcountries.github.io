@@ -25,6 +25,89 @@ Used by educators, researchers, journalists, developers, and geography enthusias
 
 ---
 
+## Download Dataset
+
+The complete dataset is available as a downloadable JSON file.
+
+[![Download JSON](https://img.shields.io/badge/Download-data.json-blue?style=for-the-badge&logo=json)](https://raw.githubusercontent.com/middleofcountries/middleofcountries.github.io/main/data.json)
+
+**Direct link:** [`data.json`](https://raw.githubusercontent.com/middleofcountries/middleofcountries.github.io/main/data.json)
+
+### What's in the dataset?
+
+The JSON file contains the geographic center (centroid) of every country, computed as the **area-weighted geometric centroid** of the country's polygon boundary.
+
+Each country record includes:
+
+| Field | Description |
+|-------|-------------|
+| `name` | Country name in English |
+| `slug` | URL identifier used in detail pages |
+| `latitude` | Centroid latitude — WGS84, 6 decimal degrees |
+| `longitude` | Centroid longitude — WGS84, 6 decimal degrees |
+| `detail_page` | Link to the country's interactive map page |
+| `maps.google` | Google Maps link at the centroid |
+| `maps.openstreetmap` | OpenStreetMap link at the centroid |
+| `maps.apple` | Apple Maps link at the centroid |
+
+The file header (`_metadata`) contains full academic documentation: methodology, data sources, license, project history, and schema description.
+
+### Quick example
+
+```json
+{
+  "name": "Turkey",
+  "slug": "turkiye",
+  "latitude": 39.059753,
+  "longitude": 34.902512,
+  "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html",
+  "maps": {
+    "google": "https://www.google.com/maps?q=39.059753,34.902512",
+    "openstreetmap": "https://www.openstreetmap.org/?mlat=39.059753&mlon=34.902512&zoom=5",
+    "apple": "https://maps.apple.com/?ll=39.059753,34.902512&z=5"
+  }
+}
+```
+
+### Use in your project
+
+```js
+// Fetch the dataset
+const res  = await fetch('https://raw.githubusercontent.com/middleofcountries/middleofcountries.github.io/main/data.json');
+const data = await res.json();
+const countries = data.countries;
+
+// Find a country
+const turkey = countries.find(c => c.name === 'Turkey');
+console.log(`Center of Turkey: ${turkey.latitude}, ${turkey.longitude}`);
+
+// Open in Google Maps
+window.open(turkey.maps.google);
+```
+
+```python
+import requests
+
+data = requests.get(
+    'https://raw.githubusercontent.com/middleofcountries/'
+    'middleofcountries.github.io/main/data.json'
+).json()
+
+for country in data['countries']:
+    print(f"{country['name']}: {country['latitude']}, {country['longitude']}")
+```
+
+**Attribution required** when using this data:
+```
+Geographic centroid data © Middle of Countries (middleofcountries.github.io)
+Licensed under Open Academic License (OAL-NC 1.0)
+Source: Natural Earth / GADM 4.1 / WGS84
+```
+
+---
+
+---
+
 ## Geographic Centers of All Countries (A–Z)
 
 Coordinates are computed centroids sourced from this project's own dataset.
