@@ -70,6 +70,14 @@
 }
 </script>
 
+
+<!-- iOS PWA Optimizations -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Middle of Countries — Geographic Centers of Every Country | Interactive World Map">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23000'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" sizes="152x152" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23000'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" sizes="120x120" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23000'/%3E%3C/svg%3E">
 </head>
 <body>
 
@@ -443,6 +451,64 @@ function sstrip_share(platform) {
   border-color: rgba(5, 80, 174, 0.3);
   color: #0550ae;
 }
+
+/* ═══ SEARCH BOX ═══════════════════════════════════════════ */
+.search-wrap{
+  position:sticky;top:60px;z-index:100;
+  background:var(--bg,#000);
+  border-bottom:1px solid var(--brd,#1a1a1a);
+  padding:.75rem max(1rem,env(safe-area-inset-left));
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.search-box{
+  max-width:var(--max,880px);margin:0 auto;
+  position:relative;
+}
+.search-input{
+  width:100%;
+  background:var(--sur2,#111);
+  border:1px solid var(--brd2,#252525);
+  border-radius:.5rem;
+  padding:.65rem 2.5rem .65rem 1rem;
+  color:var(--txt,#e8e8e8);
+  font-size:.9rem;
+  font-family:inherit;
+  transition:border-color .15s;
+}
+.search-input:focus{
+  outline:none;
+  border-color:var(--acc,#73e6a1);
+}
+.search-input::placeholder{color:var(--mut,#777)}
+.search-icon{
+  position:absolute;right:.8rem;top:50%;
+  transform:translateY(-50%);
+  color:var(--mut,#777);
+  pointer-events:none;
+  font-size:1.1rem;
+}
+.search-clear{
+  position:absolute;right:.8rem;top:50%;
+  transform:translateY(-50%);
+  background:var(--sur,#0d0d0d);
+  border:none;
+  color:var(--mut,#777);
+  cursor:pointer;
+  font-size:1.2rem;
+  padding:.2rem .4rem;
+  border-radius:.3rem;
+  display:none;
+  transition:color .15s;
+}
+.search-clear:hover{color:var(--txt,#e8e8e8)}
+.search-clear.show{display:block}
+.search-results{
+  margin-top:.5rem;
+  font-size:.8rem;
+  color:var(--mut,#777);
+}
+.no-match{opacity:.4}
 </style>
 
 </footer>
@@ -574,5 +640,69 @@ am4core.ready(function() {
 <script src="assets/js/map.js"></script>
 <script src="assets/js/lang.js"></script>
 <script src="assets/js/theme.js"></script>
+<script>
+// ═══ SEARCH FUNCTIONALITY ═══════════════════════════════════
+(function(){
+  const searchInput = document.getElementById('search-input');
+  const searchClear = document.getElementById('search-clear');
+  const searchResults = document.getElementById('search-results');
+  const cards = document.querySelectorAll('.card, details.card, .ls.show .cards > *');
+  
+  if (!searchInput || cards.length === 0) return;
+  
+  let totalCards = cards.length;
+  
+  function search() {
+    const query = searchInput.value.toLowerCase().trim();
+    
+    if (query === '') {
+      cards.forEach(c => {
+        c.style.display = '';
+        c.classList.remove('no-match');
+      });
+      searchClear.classList.remove('show');
+      searchResults.textContent = '';
+      return;
+    }
+    
+    searchClear.classList.add('show');
+    let matchCount = 0;
+    
+    cards.forEach(card => {
+      const title = (card.querySelector('summary')?.textContent || 
+                     card.querySelector('.card-title, h2, h3, strong')?.textContent || 
+                     card.textContent).toLowerCase();
+      const body = card.textContent.toLowerCase();
+      
+      if (title.includes(query) || body.includes(query)) {
+        card.style.display = '';
+        card.classList.remove('no-match');
+        matchCount++;
+      } else {
+        card.style.display = 'none';
+        card.classList.add('no-match');
+      }
+    });
+    
+    searchResults.textContent = matchCount > 0 
+      ? `${matchCount} / ${totalCards} sonuç` 
+      : `Sonuç bulunamadı`;
+  }
+  
+  searchInput.addEventListener('input', search);
+  searchInput.addEventListener('keyup', (e) => {
+    if (e.key === 'Escape') {
+      searchInput.value = '';
+      search();
+    }
+  });
+  
+  searchClear.addEventListener('click', () => {
+    searchInput.value = '';
+    search();
+    searchInput.focus();
+  });
+})();
+</script>
 </body>
 </html>
