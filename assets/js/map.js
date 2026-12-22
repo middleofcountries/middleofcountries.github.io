@@ -63,6 +63,20 @@ function toSlug(name){
              .trim().toLowerCase().replace(/\s+/g,'-');
 }
 
+
+/* ---- COORDINATE MAP (from data.json) ---- */
+let COORD_MAP = {};
+fetch((location.pathname.includes('/countries/') ? '../' : '') + 'data.json')
+  .then(r => r.json())
+  .then(d => {
+    (d.countries || []).forEach(c => {
+      const lat = c.latitude, lon = c.longitude;
+      const latS = (lat >= 0 ? lat.toFixed(4) + '°N' : Math.abs(lat).toFixed(4) + '°S');
+      const lonS = (lon >= 0 ? lon.toFixed(4) + '°E' : Math.abs(lon).toFixed(4) + '°W');
+      COORD_MAP[c.name] = { lat: c.latitude, lon: c.longitude, str: latS + ', ' + lonS };
+    });
+  }).catch(() => {});
+
 /* ---------------------- Countries List ---------------------- */
 const COUNTRIES = [
   "Afghanistan","Albania","Algeria","Andorra","Angola","Antigua and Barbuda","Argentina","Armenia",
@@ -114,6 +128,15 @@ document.addEventListener('DOMContentLoaded', function() {
     polygonTemplate.stroke = am4core.color("#ffffff");
     polygonTemplate.strokeOpacity = 0.6;
     polygonTemplate.tooltipText = "{name}";
+    polygonTemplate.events.on("over", function(ev) {
+      var geoName = ev.target.dataItem && ev.target.dataItem.dataContext && ev.target.dataItem.dataContext.name;
+      if (!geoName) return;
+      var canonical = findBestCountryNameFromGeodata(geoName);
+      var coord = COORD_MAP[canonical];
+      if (coord) {
+        ev.target.tooltipText = geoName + "\n\u{1F4CD} " + coord.str;
+      }
+    });
 
     var hs = polygonTemplate.states.create("hover");
     hs.properties.fill = am4core.color("#0b64b2");
@@ -150,13 +173,16 @@ document.addEventListener('DOMContentLoaded', function() {
       const flag = iso ? `assets/flags/${iso}.svg` : `assets/flags/unknown.svg`;
 
       const card = document.createElement('div');
+      const coordData = COORD_MAP[name];
+      const coordStr = coordData ? coordData.str : '';
       card.innerHTML = `
         <a href="countries/right-in-the-middle-of-${slug}.html" style="text-decoration:none">
           <div class="country-card">
             <div class="country-flag" style="background-image:url('${flag}')"></div>
             <div style="flex:1">
               <div class="country-name">${name}</div>
-              <div style="font-size:0.8rem;color:var(--muted)" data-lang="countries.open">Open page</div>
+              ${coordStr ? `<div style="font-size:0.72rem;color:var(--muted,#888);margin-top:2px;font-family:monospace;letter-spacing:.3px">📍 ${coordStr}</div>` : ''}
+              <div style="font-size:0.8rem;color:var(--primary-color,#3aa0ff);margin-top:2px" data-lang="countries.open">See the Middle</div>
             </div>
           </div>
         </a>
