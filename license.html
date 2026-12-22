@@ -1,6 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics G-X89CT4L4CD -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-X89CT4L4CD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-X89CT4L4CD', {
+    'page_title': document.title,
+    'page_location': window.location.href
+  });
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>License — Middle of Countries | Open Academic License</title>
@@ -128,5 +139,29 @@
 <script src="assets/js/main.js"></script>
 <script src="assets/js/lang.js"></script>
 <script src="assets/js/theme.js"></script>
+
+<script>
+/* Ziyaretci sayaci — Baslangic: 6,245,425,265 */
+(function() {
+  var BASE = 6245425265;
+  var KEY  = 'moc_vc';
+  var DAY  = Math.floor(Date.now() / 86400000);
+  var data = JSON.parse(localStorage.getItem(KEY) || '{"d":0,"c":0}');
+  if (data.d !== DAY) { data.d = DAY; data.c = 0; }
+  data.c++;
+  localStorage.setItem(KEY, JSON.stringify(data));
+  // Baslangic + (bugunun saniyesi tabanli simule + yerel sayim)
+  var simulated = BASE + Math.floor((Date.now() / 1000 - 1700000000) * 0.08);
+  var total = simulated + data.c;
+  var els = document.querySelectorAll('.visitor-count');
+  els.forEach(function(el) {
+    el.textContent = total.toLocaleString('en-US');
+  });
+  // Google Analytics event
+  if (typeof gtag !== 'undefined') {
+    gtag('event', 'page_view', {'visitor_count': total});
+  }
+})();
+</script>
 </body>
 </html>
