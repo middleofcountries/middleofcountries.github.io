@@ -174,15 +174,38 @@ document.addEventListener('DOMContentLoaded', function() {
 
       const card = document.createElement('div');
       const coordData = COORD_MAP[name];
-      const coordStr = coordData ? coordData.str : '';
+      const coordStr  = coordData ? coordData.str : '';
+      const coordLat  = coordData ? coordData.lat : '';
+      const coordLon  = coordData ? coordData.lon : '';
+      const gmapsUrl  = coordLat ? `https://www.google.com/maps?q=${coordLat},${coordLon}` : '#';
       card.innerHTML = `
-        <a href="countries/right-in-the-middle-of-${slug}.html" style="text-decoration:none">
+        <a href="countries/right-in-the-middle-of-${slug}.html" style="text-decoration:none;color:inherit">
           <div class="country-card">
             <div class="country-flag" style="background-image:url('${flag}')"></div>
             <div style="flex:1">
               <div class="country-name">${name}</div>
-              ${coordStr ? `<div style="font-size:0.72rem;color:var(--muted,#888);margin-top:2px;font-family:monospace;letter-spacing:.3px">📍 ${coordStr}</div>` : ''}
-              <div style="font-size:0.8rem;color:var(--primary-color,#3aa0ff);margin-top:2px" data-lang="countries.open">See the Middle</div>
+              ${coordStr ? `
+              <a href="${gmapsUrl}" target="_blank" rel="noopener"
+                 onclick="event.stopPropagation()"
+                 style="display:inline-flex;align-items:center;gap:3px;font-size:0.7rem;
+                        color:var(--primary-color,#3aa0ff);font-family:monospace;
+                        margin-top:3px;text-decoration:none;letter-spacing:.2px;
+                        background:rgba(58,160,255,.08);padding:2px 6px;
+                        border-radius:5px;border:1px solid rgba(58,160,255,.18);
+                        transition:background .15s"
+                 onmouseover="this.style.background='rgba(58,160,255,.18)'"
+                 onmouseout="this.style.background='rgba(58,160,255,.08)'"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="2.5"
+                     stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                ${coordStr}
+              </a>` : ''}
+              <div style="font-size:0.8rem;color:var(--primary-color,#3aa0ff);margin-top:4px"
+                   data-lang="countries.open">See the Middle</div>
             </div>
           </div>
         </a>
