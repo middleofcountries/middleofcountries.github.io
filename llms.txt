@@ -222,7 +222,7 @@ The full dataset is available as JSON:
 - Tunisia: 34.1194°N, 9.5546°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tunisia.html
 - Turkmenistan: 39.1159°N, 59.3760°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-turkmenistan.html
 - Tuvalu: 7.7591°S, 178.5204°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tuvalu.html
-- Türkiye: 39.2455°N, 35.4874°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html
+- Türkiye: 39.245472°N, 35.487361°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-t-rkiye.html
 - Uganda: 1.2757°N, 32.3670°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-uganda.html
 - Ukraine: 49.1601°N, 31.2553°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-ukraine.html
 - United Arab Emirates: 23.9078°N, 54.3037°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-united-arab-emirates.html
