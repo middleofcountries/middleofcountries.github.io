@@ -631,6 +631,15 @@ am4core.ready(function() {
   polygonTemplate.stroke = am4core.color("#ffffff");
   polygonTemplate.strokeOpacity = 0.6;
   polygonTemplate.tooltipText = "{name}";
+    polygonTemplate.events.on("over", function(ev) {
+      var geoName = ev.target.dataItem && ev.target.dataItem.dataContext && ev.target.dataItem.dataContext.name;
+      if (!geoName) return;
+      var canonical = (typeof findBestCountryNameFromGeodata === 'function') ? findBestCountryNameFromGeodata(geoName) : geoName;
+      var coord = (typeof COORD_MAP !== 'undefined') ? COORD_MAP[canonical] : null;
+      if (coord) {
+        ev.target.tooltipText = geoName + "\n\u{1F4CD} " + coord.str;
+      }
+    });
 
   var hs = polygonTemplate.states.create("hover");
   hs.properties.fill = am4core.color("#0b64b2");
