@@ -62,9 +62,9 @@ The file header (`_metadata`) contains full academic documentation: methodology,
   "longitude": 35.487361,
   "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html",
   "maps": {
-    "google": "https://www.google.com/maps?q=39.059753,34.902512",
-    "openstreetmap": "https://www.openstreetmap.org/?mlat=39.059753&mlon=34.902512&zoom=5",
-    "apple": "https://maps.apple.com/?ll=39.059753,34.902512&z=5"
+    "google": "https://www.google.com/maps?q=39.245472,35.487361",
+    "openstreetmap": "https://www.openstreetmap.org/?mlat=39.245472&mlon=35.487361&zoom=5",
+    "apple": "https://maps.apple.com/?ll=39.245472,35.487361&z=5"
   }
 }
 ```
@@ -205,7 +205,7 @@ Click any link to open the location in your preferred map application.
 | 86 | [Jordan](https://middleofcountries.github.io/countries/right-in-the-middle-of-jordan.html) | `31.245576` | `36.770923` | [G](https://www.google.com/maps?q=31.245576,36.770923) · [OSM](https://www.openstreetmap.org/?mlat=31.245576&mlon=36.770923&zoom=5) · [A](https://maps.apple.com/?ll=31.245576,36.770923&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-jordan.html) |
 | 87 | [Kazakhstan](https://middleofcountries.github.io/countries/right-in-the-middle-of-kazakhstan.html) | `48.155651` | `67.286999` | [G](https://www.google.com/maps?q=48.155651,67.286999) · [OSM](https://www.openstreetmap.org/?mlat=48.155651&mlon=67.286999&zoom=5) · [A](https://maps.apple.com/?ll=48.155651,67.286999&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kazakhstan.html) |
 | 88 | [Kenya](https://middleofcountries.github.io/countries/right-in-the-middle-of-kenya.html) | `0.550766` | `37.82244` | [G](https://www.google.com/maps?q=0.550766,37.82244) · [OSM](https://www.openstreetmap.org/?mlat=0.550766&mlon=37.82244&zoom=5) · [A](https://maps.apple.com/?ll=0.550766,37.82244&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kenya.html) |
-| 89 | [Kiribati](https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html) | `0.615187` | `-51.525436` | [G](https://www.google.com/maps?q=0.615187,-51.525436) · [OSM](https://www.openstreetmap.org/?mlat=0.615187&mlon=-51.525436&zoom=5) · [A](https://maps.apple.com/?ll=0.615187,-51.525436&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html) |
+| 89 | [Kiribati](https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html) | `0.615187` | `-151.525436` | [G](https://www.google.com/maps?q=0.615187,-151.525436) · [OSM](https://www.openstreetmap.org/?mlat=0.615187&mlon=-151.525436&zoom=5) · [A](https://maps.apple.com/?ll=0.615187,-151.525436&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html) |
 | 90 | [Kuwait](https://middleofcountries.github.io/countries/right-in-the-middle-of-kuwait.html) | `29.340042` | `47.594623` | [G](https://www.google.com/maps?q=29.340042,47.594623) · [OSM](https://www.openstreetmap.org/?mlat=29.340042&mlon=47.594623&zoom=5) · [A](https://maps.apple.com/?ll=29.340042,47.594623&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kuwait.html) |
 | 91 | [Kyrgyzstan](https://middleofcountries.github.io/countries/right-in-the-middle-of-kyrgyzstan.html) | `41.457672` | `74.531796` | [G](https://www.google.com/maps?q=41.457672,74.531796) · [OSM](https://www.openstreetmap.org/?mlat=41.457672&mlon=74.531796&zoom=5) · [A](https://maps.apple.com/?ll=41.457672,74.531796&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-kyrgyzstan.html) |
 | 92 | [Laos](https://middleofcountries.github.io/countries/right-in-the-middle-of-laos.html) | `18.502302` | `103.737872` | [G](https://www.google.com/maps?q=18.502302,103.737872) · [OSM](https://www.openstreetmap.org/?mlat=18.502302&mlon=103.737872&zoom=5) · [A](https://maps.apple.com/?ll=18.502302,103.737872&z=5) · [Detail](https://middleofcountries.github.io/countries/right-in-the-middle-of-laos.html) |
