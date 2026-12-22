@@ -56,10 +56,10 @@ The file header (`_metadata`) contains full academic documentation: methodology,
 
 ```json
 {
-  "name": "Turkey",
-  "slug": "turkiye",
-  "latitude": 39.059753,
-  "longitude": 34.902512,
+  "name": "Türkiye",
+  "slug": "t-rkiye",
+  "latitude": 39.245472,
+  "longitude": 35.487361,
   "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html",
   "maps": {
     "google": "https://www.google.com/maps?q=39.059753,34.902512",
@@ -331,7 +331,7 @@ All centroids use **WGS84** (standard GPS coordinate system), 6-decimal precisio
 
 1. Country boundary polygon obtained from Natural Earth / GADM 4.1
 2. Centroid calculated using **area-weighted polygon averaging**
-3. For non-contiguous territories, the largest polygon is used
+3. For non-contiguous territories, the area-weighted centroid of all polygons is used
 4. Coordinates stored in decimal degrees, WGS84 ellipsoid
 
 > The geometric centroid may fall outside the country boundary for concave-shaped countries.
