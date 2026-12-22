@@ -43,6 +43,80 @@
           <li><a href="/world-map" data-lang="nav.map">World Map</a></li>
           <li><a href="/methodology" data-lang="nav.methodology">Methodology</a></li>
           <li><a href="/about-us" data-lang="nav.about">About</a></li>
+                    <li class="nav-tools-li" style="position:relative;">
+            <a href="#" class="nav-tools-btn" data-lang="nav.tools"
+               style="display:flex;align-items:center;gap:4px;"
+               onclick="return false;"
+               onmouseenter="document.getElementById('tools-dd').style.display='block'"
+               onmouseleave="document.getElementById('tools-dd').style.display='none'">
+              Tools
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+            <ul id="tools-dd"
+                style="display:none;position:absolute;top:100%;left:0;background:var(--header-bg,#fff);
+                       border:1px solid var(--border-color,#e5e7eb);border-radius:10px;
+                       box-shadow:0 8px 24px rgba(0,0,0,.12);min-width:220px;z-index:999;
+                       padding:6px 0;list-style:none;"
+                onmouseenter="this.style.display='block'"
+                onmouseleave="this.style.display='none'">
+              <li>
+                <a href="/world-centroids-api/"
+                   style="display:flex;align-items:center;gap:8px;padding:9px 14px;
+                          text-decoration:none;color:var(--text-color,#333);font-size:.85rem;
+                          transition:background .15s;"
+                   onmouseover="this.style.background='var(--stat-bg,#f0f4ff)'"
+                   onmouseout="this.style.background='transparent'">
+                  <span style="font-size:1rem;">📦</span>
+                  <span>
+                    <strong style="display:block;font-size:.85rem;">World Centroids API</strong>
+                    <span style="font-size:.74rem;color:var(--muted,#888);">JSON · GeoJSON · CSV · SQL</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="/distance-between-countries/"
+                   style="display:flex;align-items:center;gap:8px;padding:9px 14px;
+                          text-decoration:none;color:var(--text-color,#333);font-size:.85rem;
+                          transition:background .15s;"
+                   onmouseover="this.style.background='var(--stat-bg,#f0f4ff)'"
+                   onmouseout="this.style.background='transparent'">
+                  <span style="font-size:1rem;">📏</span>
+                  <span>
+                    <strong style="display:block;font-size:.85rem;">Distance Calculator</strong>
+                    <span style="font-size:.74rem;color:var(--muted,#888);">Between any two countries</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="/pole-of-inaccessibility/"
+                   style="display:flex;align-items:center;gap:8px;padding:9px 14px;
+                          text-decoration:none;color:var(--text-color,#333);font-size:.85rem;
+                          transition:background .15s;"
+                   onmouseover="this.style.background='var(--stat-bg,#f0f4ff)'"
+                   onmouseout="this.style.background='transparent'">
+                  <span style="font-size:1rem;">🏔</span>
+                  <span>
+                    <strong style="display:block;font-size:.85rem;">Pole of Inaccessibility</strong>
+                    <span style="font-size:.74rem;color:var(--muted,#888);">Farthest inland points</span>
+                  </span>
+                </a>
+              </li>
+              <li style="border-top:1px solid var(--border-color,#e5e7eb);margin-top:4px;padding-top:4px;">
+                <a href="/api"
+                   style="display:flex;align-items:center;gap:8px;padding:9px 14px;
+                          text-decoration:none;color:var(--text-color,#333);font-size:.85rem;
+                          transition:background .15s;"
+                   onmouseover="this.style.background='var(--stat-bg,#f0f4ff)'"
+                   onmouseout="this.style.background='transparent'">
+                  <span style="font-size:1rem;">🔌</span>
+                  <span>
+                    <strong style="display:block;font-size:.85rem;">API Documentation</strong>
+                    <span style="font-size:.74rem;color:var(--muted,#888);">Free, no key required</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
           <li><a href="/contact" data-lang="nav.contact">Contact</a></li>
       </ul>
     </nav>
@@ -85,6 +159,20 @@
       <a href="/terms" data-lang="footer.terms">Terms of Use</a> |
       <a href="/license" data-lang="footer.license">License</a> |
       <a href="/docs" data-lang="footer.docs">Documentation</a>
+    
+    <div class="footer-tools" style="margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border-color,#e5e7eb);">
+      <div style="font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--muted,#888);margin-bottom:.5rem;">Tools & Data</div>
+      <div style="display:flex;flex-wrap:wrap;gap:.5rem .8rem;">
+        <a href="/world-centroids-api/" style="color:var(--primary-color,#667eea);text-decoration:none;font-size:.82rem;">📦 World Centroids API</a>
+        <span style="color:var(--border-color,#ccc)">|</span>
+        <a href="/distance-between-countries/" style="color:var(--primary-color,#667eea);text-decoration:none;font-size:.82rem;">📏 Distance Calculator</a>
+        <span style="color:var(--border-color,#ccc)">|</span>
+        <a href="/pole-of-inaccessibility/" style="color:var(--primary-color,#667eea);text-decoration:none;font-size:.82rem;">🏔 Pole of Inaccessibility</a>
+        <span style="color:var(--border-color,#ccc)">|</span>
+        <a href="/api" style="color:var(--primary-color,#667eea);text-decoration:none;font-size:.82rem;">🔌 API</a>
+        <span style="color:var(--border-color,#ccc)">|</span>
+        <a href="/widget" style="color:var(--primary-color,#667eea);text-decoration:none;font-size:.82rem;">🔧 Widget</a>
+      </div>
     </div>
   </div>
 </footer>
