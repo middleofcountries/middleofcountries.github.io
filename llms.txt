@@ -1,1 +1,266 @@
+# Middle of Countries
 
+> Geographic centers (centroids) of every sovereign country in the world.
+
+## What is this?
+
+Middle of Countries is an open dataset and interactive web application that shows the exact geographic center of every country on Earth. The centroid is calculated using the Area-Weighted Centroid method on WGS84 ellipsoid data from Natural Earth and GADM 4.1 boundary datasets.
+
+## Key Facts
+
+- **Coverage**: 195 sovereign countries
+- **Coordinate system**: WGS84 (GPS standard)
+- **Calculation method**: Area-Weighted Centroid
+- **Data sources**: Natural Earth, GADM 4.1
+- **Languages**: English, Spanish, Portuguese, French, Turkish, Russian, Arabic, Chinese, German, Italian, Japanese, Korean, Hindi
+- **Last updated**: 2024
+- **License**: Open data, MIT License
+
+## How to use this data
+
+The full dataset is available as JSON:
+- Dataset URL: https://middleofcountries.github.io/data.json
+- Format: JSON array of country objects
+- Each entry contains: name, slug, latitude, longitude, Google Maps link, OpenStreetMap link, Apple Maps link
+
+## Example data structure
+
+```json
+{
+  "name": "Turkey",
+  "slug": "t-rkiye",
+  "latitude": 39.059,
+  "longitude": 34.924,
+  "maps": {
+    "google": "https://www.google.com/maps?q=39.059,34.924",
+    "openstreetmap": "https://www.openstreetmap.org/?mlat=39.059&mlon=34.924&zoom=5",
+    "apple": "https://maps.apple.com/?ll=39.059,34.924&z=5"
+  }
+}
+```
+
+## All Country Geographic Centers
+
+- Afghanistan: 33.8363°N, 66.0084°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-afghanistan.html
+- Albania: 41.1425°N, 20.0538°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-albania.html
+- Algeria: 28.1489°N, 2.6531°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-algeria.html
+- Andorra: 42.5413°N, 1.5608°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-andorra.html
+- Angola: 12.2923°S, 17.5370°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-angola.html
+- Antigua and Barbuda: 17.2841°N, 61.7922°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-antigua-and-barbuda.html
+- Argentina: 35.3787°S, 65.1731°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-argentina.html
+- Armenia: 40.2890°N, 44.9324°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-armenia.html
+- Australia: 25.7323°S, 134.4911°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-australia.html
+- Austria: 47.5857°N, 14.1307°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-austria.html
+- Azerbaijan: 40.2893°N, 47.5413°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-azerbaijan.html
+- Bahamas: 24.2240°N, 76.5515°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-bahamas.html
+- Bahrain: 26.0355°N, 50.5635°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-bahrain.html
+- Bangladesh: 23.8457°N, 90.2420°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-bangladesh.html
+- Barbados: 13.1811°N, 59.5612°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-barbados.html
+- Belarus: 53.5319°N, 28.0336°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-belarus.html
+- Belgium: 50.6375°N, 4.6400°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-belgium.html
+- Belize: 17.2083°N, 88.6939°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-belize.html
+- Benin: 9.6412°N, 2.3287°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-benin.html
+- Bhutan: 27.4215°N, 90.4067°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-bhutan.html
+- Bolivia: 16.7069°S, 64.6848°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-bolivia.html
+- Bosnia and Herzegovina: 44.1717°N, 17.7734°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-bosnia-and-herzegovina.html
+- Botswana: 22.1858°S, 23.7990°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-botswana.html
+- Brazil: 10.7809°S, 53.0925°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-brazil.html
+- Brunei: 4.5165°N, 114.7272°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-brunei.html
+- Bulgaria: 42.7685°N, 25.2175°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-bulgaria.html
+- Burkina Faso: 12.2696°N, 1.7555°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-burkina-faso.html
+- Burundi: 3.3574°S, 29.8751°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-burundi.html
+- Cabo Verde: 15.9452°N, 23.9757°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-cabo-verde.html
+- Cambodia: 12.7156°N, 104.9028°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-cambodia.html
+- Cameroon: 5.6931°N, 12.7370°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-cameroon.html
+- Canada: 61.3764°N, 98.2937°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-canada.html
+- Central African Republic: 6.5663°N, 20.4648°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-central-african-republic.html
+- Chad: 15.3331°N, 18.6463°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-chad.html
+- Chile: 37.7436°S, 71.3644°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-chile.html
+- China: 36.5593°N, 103.8326°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-china.html
+- Colombia: 3.9094°N, 73.0838°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-colombia.html
+- Comoros: 11.8842°S, 43.6802°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-comoros.html
+- Congo (Congo-Brazzaville): 0.8389°S, 15.2183°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-congo-congo-brazzaville.html
+- Costa Rica: 9.9734°N, 84.1935°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-costa-rica.html
+- Croatia: 45.0675°N, 16.3957°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-croatia.html
+- Cuba: 21.6253°N, 79.0352°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-cuba.html
+- Cyprus: 34.9152°N, 32.9900°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-cyprus.html
+- Czechia: 49.7324°N, 15.3141°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-czechia.html
+- Democratic Republic of the Congo: 2.8798°S, 23.6451°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-democratic-republic-of-the-congo.html
+- Denmark: 55.9654°N, 10.0514°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-denmark.html
+- Djibouti: 11.7502°N, 42.5665°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-djibouti.html
+- Dominica: 15.4364°N, 61.3569°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-dominica.html
+- Dominican Republic: 18.8964°N, 70.4966°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-dominican-republic.html
+- Ecuador: 1.4262°S, 78.7723°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-ecuador.html
+- Egypt: 26.4929°N, 29.8612°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-egypt.html
+- El Salvador: 13.7358°N, 88.8710°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-el-salvador.html
+- Equatorial Guinea: 1.7070°N, 10.3329°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-equatorial-guinea.html
+- Eritrea: 15.3575°N, 38.8529°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-eritrea.html
+- Estonia: 58.6710°N, 25.5358°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-estonia.html
+- Eswatini: 26.5619°S, 31.4800°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-eswatini.html
+- Ethiopia: 8.6230°N, 39.6006°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-ethiopia.html
+- Fiji: 17.4476°S, 163.4079°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-fiji.html
+- Finland: 64.4954°N, 26.2708°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-finland.html
+- France: 46.2276°N, 2.2137°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-france.html
+- Gabon: 0.5917°S, 11.7896°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-gabon.html
+- Gambia: 13.4497°N, 15.3976°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-gambia.html
+- Georgia: 42.1688°N, 43.5075°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-georgia.html
+- Germany: 51.1064°N, 10.3815°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-germany.html
+- Ghana: 7.9540°N, 1.2165°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-ghana.html
+- Greece: 39.0512°N, 22.9748°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-greece.html
+- Greenland: 74.7360°N, 41.3457°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-greenland.html
+- Grenada: 12.1534°N, 61.6567°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-grenada.html
+- Guatemala: 15.6960°N, 90.3602°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-guatemala.html
+- Guinea: 10.4346°N, 10.9431°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-guinea.html
+- Guinea-Bissau: 12.0269°N, 14.9775°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-guinea-bissau.html
+- Guyana: 4.7935°N, 58.9801°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-guyana.html
+- Haiti: 18.9384°N, 72.6909°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-haiti.html
+- Honduras: 14.8210°N, 86.6252°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-honduras.html
+- Hungary: 47.1632°N, 19.3968°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-hungary.html
+- Iceland: 64.9983°N, 18.5964°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-iceland.html
+- India: 22.8880°N, 79.6071°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-india.html
+- Indonesia: 2.2230°S, 117.2704°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-indonesia.html
+- Iran: 32.5707°N, 54.2769°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-iran.html
+- Iraq: 33.0398°N, 43.7450°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-iraq.html
+- Ireland: 53.1782°N, 8.1450°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-ireland.html
+- Israel: 31.4476°N, 34.9970°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-israel.html
+- Italy: 42.7867°N, 12.0720°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-italy.html
+- Jamaica: 18.1552°N, 77.3188°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-jamaica.html
+- Japan: 37.5512°N, 137.9783°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-japan.html
+- Jordan: 31.2456°N, 36.7709°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-jordan.html
+- Kazakhstan: 48.1557°N, 67.2870°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-kazakhstan.html
+- Kenya: 0.5508°N, 37.8224°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-kenya.html
+- Kiribati: 0.6152°N, 51.5254°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html
+- Kuwait: 29.3400°N, 47.5946°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-kuwait.html
+- Kyrgyzstan: 41.4577°N, 74.5318°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-kyrgyzstan.html
+- Laos: 18.5023°N, 103.7379°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-laos.html
+- Latvia: 56.8518°N, 24.9086°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-latvia.html
+- Lebanon: 33.9201°N, 35.8798°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-lebanon.html
+- Lesotho: 29.5797°S, 28.2286°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-lesotho.html
+- Liberia: 6.4522°N, 9.3199°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-liberia.html
+- Libya: 27.0303°N, 18.0096°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-libya.html
+- Liechtenstein: 47.1382°N, 9.5409°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-liechtenstein.html
+- Lithuania: 55.3270°N, 23.8882°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-lithuania.html
+- Luxembourg: 49.7668°N, 6.0718°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-luxembourg.html
+- Madagascar: 19.3732°S, 46.7060°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-madagascar.html
+- Malawi: 13.2172°S, 34.2899°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-malawi.html
+- Malaysia: 3.7924°N, 109.6989°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-malaysia.html
+- Maldives: 3.8278°N, 73.3023°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-maldives.html
+- Mali: 17.3442°N, 3.5391°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-mali.html
+- Malta: 35.9210°N, 14.4038°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-malta.html
+- Marshall Islands: 7.1145°N, 170.0995°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-marshall-islands.html
+- Mauritania: 20.2562°N, 10.3434°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-mauritania.html
+- Mauritius: 20.1855°S, 57.8497°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-mauritius.html
+- Mexico: 23.9492°N, 102.5303°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-mexico.html
+- Micronesia: 6.9673°N, 155.2607°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-micronesia.html
+- Moldova: 47.1951°N, 28.4614°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-moldova.html
+- Monaco: 43.7398°N, 7.3990°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-monaco.html
+- Mongolia: 46.8258°N, 103.0563°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-mongolia.html
+- Montenegro: 42.7858°N, 19.2385°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-montenegro.html
+- Morocco: 29.8417°N, 8.3964°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-morocco.html
+- Mozambique: 17.2687°S, 35.5379°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-mozambique.html
+- Myanmar: 21.1677°N, 96.4893°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-myanmar.html
+- Namibia: 22.1292°S, 17.2111°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-namibia.html
+- Nauru: 0.5208°S, 166.9331°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-nauru.html
+- Nepal: 28.2479°N, 83.9163°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-nepal.html
+- Netherlands: 52.0698°N, 5.2168°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-netherlands.html
+- New Zealand: 41.8294°S, 171.4707°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-new-zealand.html
+- Nicaragua: 12.8455°N, 85.0334°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-nicaragua.html
+- Niger: 17.4185°N, 9.3860°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-niger.html
+- Nigeria: 9.5953°N, 8.0912°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-nigeria.html
+- North Korea: 40.1506°N, 127.1838°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-north-korea.html
+- North Macedonia: 41.5950°N, 21.6838°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-north-macedonia.html
+- Norway: 68.7943°N, 15.4096°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-norway.html
+- Oman: 20.6019°N, 56.0927°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-oman.html
+- Pakistan: 29.9485°N, 69.3413°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-pakistan.html
+- Palau: 7.1976°N, 134.3480°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-palau.html
+- Panama: 8.5146°N, 80.1213°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-panama.html
+- Papua New Guinea: 6.4701°S, 145.2315°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-papua-new-guinea.html
+- Paraguay: 23.2275°S, 58.3984°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-paraguay.html
+- Peru: 9.1544°S, 74.3781°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-peru.html
+- Philippines: 11.7628°N, 122.8747°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-philippines.html
+- Poland: 52.1248°N, 19.3943°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-poland.html
+- Portugal: 39.5871°N, 8.5908°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-portugal.html
+- Qatar: 25.3131°N, 51.1868°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-qatar.html
+- Romania: 45.8535°N, 24.9729°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-romania.html
+- Russia: 61.9669°N, 96.6276°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-russia.html
+- Rwanda: 1.9928°S, 29.9191°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-rwanda.html
+- Saint Kitts and Nevis: 17.2710°N, 62.6985°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-kitts-and-nevis.html
+- Saint Lucia: 13.9027°N, 60.9703°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-lucia.html
+- Saint Vincent and the Grenadines: 13.2162°N, 61.2034°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-saint-vincent-and-the-grenadines.html
+- Samoa: 13.7546°S, 172.1612°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-samoa.html
+- San Marino: 43.9365°N, 12.4422°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-san-marino.html
+- Sao Tome and Principe: 0.4443°N, 6.7264°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-sao-tome-and-principe.html
+- Saudi Arabia: 24.1223°N, 44.5369°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-saudi-arabia.html
+- Senegal: 14.3678°N, 14.4713°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-senegal.html
+- Serbia: 44.2221°N, 20.7893°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-serbia.html
+- Seychelles: 6.4900°S, 52.0623°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-seychelles.html
+- Sierra Leone: 8.5631°N, 11.7950°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-sierra-leone.html
+- Singapore: 1.3589°N, 103.8135°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-singapore.html
+- Slovakia: 48.7049°N, 19.4804°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-slovakia.html
+- Slovenia: 46.1161°N, 14.8081°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-slovenia.html
+- Solomon Islands: 8.9096°S, 159.6381°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-solomon-islands.html
+- Somalia: 4.7488°N, 45.7061°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-somalia.html
+- South Africa: 29.0150°S, 25.1633°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-south-africa.html
+- South Korea: 36.3734°N, 127.8191°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-south-korea.html
+- South Sudan: 7.2835°N, 30.3011°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-south-sudan.html
+- Spain: 40.2272°N, 3.6526°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-spain.html
+- Sri Lanka: 7.6159°N, 80.7032°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-sri-lanka.html
+- Sudan: 15.9802°N, 29.9354°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-sudan.html
+- Suriname: 4.1312°N, 55.9111°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-suriname.html
+- Sweden: 62.7771°N, 16.7545°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-sweden.html
+- Switzerland: 46.7990°N, 8.2154°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-switzerland.html
+- Syria: 35.0230°N, 38.5046°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-syria.html
+- Taiwan: 23.7530°N, 120.9499°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-taiwan.html
+- Tajikistan: 38.5299°N, 71.0158°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tajikistan.html
+- Tanzania: 6.2751°S, 34.8136°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tanzania.html
+- Thailand: 15.1144°N, 101.0033°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-thailand.html
+- Timor-Leste: 8.8238°S, 125.8511°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-timor-leste.html
+- Togo: 8.5268°N, 0.9623°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-togo.html
+- Tonga: 20.0666°S, 174.8685°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-tonga.html
+- Trinidad and Tobago: 10.4688°N, 61.2585°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-trinidad-and-tobago.html
+- Tunisia: 34.1194°N, 9.5546°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tunisia.html
+- Turkmenistan: 39.1159°N, 59.3760°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-turkmenistan.html
+- Tuvalu: 7.7591°S, 178.5204°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-tuvalu.html
+- Türkiye: 39.2455°N, 35.4874°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-turkiye.html
+- Uganda: 1.2757°N, 32.3670°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-uganda.html
+- Ukraine: 49.1601°N, 31.2553°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-ukraine.html
+- United Arab Emirates: 23.9078°N, 54.3037°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-united-arab-emirates.html
+- United Kingdom: 54.1470°N, 2.8870°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-united-kingdom.html
+- United States: 39.8333°N, 98.5833°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-united-states.html
+- Uruguay: 32.7983°S, 56.0171°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-uruguay.html
+- Uzbekistan: 41.7560°N, 63.1404°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-uzbekistan.html
+- Vanuatu: 16.2013°S, 167.7008°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-vanuatu.html
+- Vatican City: 41.9033°N, 12.4534°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-vatican-city.html
+- Venezuela: 7.1277°N, 66.1688°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-venezuela.html
+- Vietnam: 16.6422°N, 106.3009°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-vietnam.html
+- Yemen: 15.9054°N, 47.5906°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-yemen.html
+- Zambia: 13.4601°S, 27.7742°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-zambia.html
+- Zimbabwe: 19.0025°S, 29.8519°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-zimbabwe.html
+
+## Pages
+
+- Home / Interactive Map: https://middleofcountries.github.io/
+- World Map: https://middleofcountries.github.io/world-map
+- Methodology: https://middleofcountries.github.io/methodology
+- About: https://middleofcountries.github.io/about-us
+- Documentation / API: https://middleofcountries.github.io/docs
+- Dataset (JSON): https://middleofcountries.github.io/data.json
+
+## Common Questions
+
+**What is the geographic center of a country?**
+The point that minimizes the average distance to all points within the country's borders. Calculated as an area-weighted centroid of the country's polygon.
+
+**Is this the same as the capital city?**
+No. The geographic center is a mathematical centroid and rarely coincides with the capital. For example, the center of Russia is in Siberia, far from Moscow.
+
+**How accurate are the coordinates?**
+Coordinates are accurate to 4 decimal places (~11 meters precision) based on GADM 4.1 boundary data.
+
+**Can I use this data in my project?**
+Yes. The data is open source under MIT License. Please link back to https://middleofcountries.github.io when using the data.
+
+## Contact
+
+Questions and feedback: https://middleofcountries.github.io/contact
+GitHub: https://github.com/middleofcountries/middleofcountries.github.io
