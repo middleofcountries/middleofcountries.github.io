@@ -2,7 +2,7 @@
   "_metadata": {
     "title": "Geographic Centers of All Countries",
     "subtitle": "Area-Weighted Centroids of World Countries — Open Academic Dataset",
-    "description": "This dataset contains the computed geographic center (centroid) of every sovereign country in the world. Each centroid is calculated as the area-weighted geometric center of the country's polygon boundary, using Natural Earth and GADM 4.1 vector boundary data on the WGS84 ellipsoid. For non-contiguous territories, the centroid of the largest polygon is used. Coordinates are expressed in decimal degrees with 6-digit precision.",
+    "description": "This dataset contains the computed geographic center (centroid) of every sovereign country and major autonomous territory in the world. Each centroid is calculated as the area-weighted geometric center of the country's polygon boundary, using Natural Earth and GADM 4.1 vector boundary data on the WGS84 ellipsoid. For non-contiguous territories, the area-weighted centroid of all polygons is used.",
     "methodology": "Boundary polygons sourced from Natural Earth (1:10m, public domain) and GADM 4.1 (academic license). Centroids computed via area-weighted polygon centroid algorithm. Coordinate system: WGS84 (EPSG:4326). See methodology page: https://middleofcountries.github.io/methodology.html",
     "history": "Project initiated in 2008 by Mustafa Soylu with an initial dataset of approximately 20 countries, focusing on the mathematical definition of a country's geographic center. Over the years, the dataset was expanded and refined through contributions from academic researchers, geographers, and GIS specialists. By 2015, coverage had grown to 60+ countries. As of 2025, the dataset covers 195 sovereign states and territories, verified against multiple authoritative boundary sources.",
     "keywords": [
@@ -95,7 +95,7 @@
       }
     },
     "generated": "2026-12-02T09:03:20Z",
-    "total_countries": 195
+    "total_countries": 196
   },
   "countries": [
     {
@@ -1506,12 +1506,12 @@
       "name": "Kiribati",
       "slug": "kiribati",
       "latitude": 0.615187,
-      "longitude": -51.525436,
+      "longitude": -151.525436,
       "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-kiribati.html",
       "maps": {
-        "google": "https://www.google.com/maps?q=0.615187,-51.525436",
-        "openstreetmap": "https://www.openstreetmap.org/?mlat=0.615187&mlon=-51.525436&zoom=5",
-        "apple": "https://maps.apple.com/?ll=0.615187,-51.525436&z=5"
+        "google": "https://www.google.com/maps?q=0.615187,-151.525436",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=0.615187&mlon=-151.525436&zoom=5",
+        "apple": "https://maps.apple.com/?ll=0.615187,-151.525436&z=5"
       },
       "capital": "South Tarawa",
       "population": 119000,
@@ -2205,6 +2205,22 @@
       "population": 18024,
       "area_km2": 459,
       "continent": "Oceania"
+    },
+    {
+      "name": "Palestine",
+      "slug": "palestine",
+      "latitude": 31.952162,
+      "longitude": 35.233154,
+      "capital": "Ramallah",
+      "population": 5371230,
+      "area_km2": 6220,
+      "continent": "Asia",
+      "detail_page": "https://middleofcountries.github.io/countries/right-in-the-middle-of-palestine.html",
+      "maps": {
+        "google": "https://www.google.com/maps?q=31.952162,35.233154",
+        "openstreetmap": "https://www.openstreetmap.org/?mlat=31.952162&mlon=35.233154&zoom=5",
+        "apple": "https://maps.apple.com/?ll=31.952162,35.233154&z=5"
+      }
     },
     {
       "name": "Panama",
