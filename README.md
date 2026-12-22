@@ -367,7 +367,6 @@ For commercial use: middleofcountries@gmail.com
 ## Contact
 
 - Site: [middleofcountries.github.io](https://middleofcountries.github.io)
-- Email: middleofcountries@gmail.com
 - Issues: [github.com/middleofcountries](https://github.com/middleofcountries/middleofcountries.github.io/issues)
 - Docs: [middleofcountries.github.io/docs.html](https://middleofcountries.github.io/docs.html)
 
