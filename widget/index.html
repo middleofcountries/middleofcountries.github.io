@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Embed Widget — Middle of Countries</title>
+<meta name="description" content="Embed a geographic center widget for any country on your website. Free, no API key required.">
+<link rel="canonical" href="https://middleofcountries.github.io/widget">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--accent:#667eea;--accent2:#764ba2;--bg:#f8f9fa;--card:#fff;--border:#e5e7eb;--text:#1a1a2e;--muted:#6b7280;--code-bg:#1e1e2e;--code-text:#cdd6f4}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+header{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:2rem 1.5rem;text-align:center}
+header h1{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;margin-bottom:.5rem}
+header p{opacity:.85;font-size:.95rem;max-width:560px;margin:0 auto}
+nav{background:#fff;border-bottom:1px solid var(--border);padding:.75rem 1.5rem;display:flex;gap:1rem;flex-wrap:wrap;position:sticky;top:0;z-index:100}
+nav a{color:var(--accent);text-decoration:none;font-size:.85rem;font-weight:600}
+.container{max-width:900px;margin:0 auto;padding:2rem 1.5rem}
+.section{background:var(--card);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem;box-shadow:0 2px 12px rgba(102,126,234,.08)}
+h2{font-size:1.2rem;font-weight:700;color:var(--accent);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+p{color:var(--muted);margin-bottom:.75rem;font-size:.9rem}
+pre{background:var(--code-bg);border-radius:10px;padding:1rem;overflow-x:auto;font-size:.8rem;color:var(--code-text);margin:.75rem 0;white-space:pre-wrap}
+.demo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.5rem;margin:1rem 0}
+.copy-btn{background:var(--accent);color:#fff;border:none;padding:.5rem 1rem;border-radius:7px;cursor:pointer;font-size:.8rem;float:right;margin-bottom:.5rem}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--border)}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>🔌 Embed Widget</h1>
+  <p>Add a geographic center card to any website with one line of code</p>
+</header>
+<nav>
+  <a href="/">🏠 Home</a>
+  <a href="/api">API Docs</a>
+  <a href="data.json" target="_blank">Dataset</a>
+</nav>
+<div class="container">
+
+  <div class="section">
+    <h2>Quick Start</h2>
+    <p>Add two lines to your HTML and you get a beautiful geographic center card:</p>
+    <button class="copy-btn" onclick="copyCode()">Copy Code</button>
+    <pre id="embed-code">&lt;!-- Middle of Countries Widget --&gt;
+&lt;div class="moc-widget" data-country="Germany"&gt;&lt;/div&gt;
+&lt;script src="https://middleofcountries.github.io/widget.js"&gt;&lt;/script&gt;</pre>
+  </div>
+
+  <div class="section">
+    <h2>Options</h2>
+    <table style="width:100%;border-collapse:collapse;font-size:.85rem">
+      <tr style="background:linear-gradient(135deg,#667eea,#764ba2);color:#fff">
+        <th style="padding:.6rem .9rem;text-align:left">Attribute</th>
+        <th style="padding:.6rem .9rem;text-align:left">Values</th>
+        <th style="padding:.6rem .9rem;text-align:left">Description</th>
+      </tr>
+      <tr><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border)"><code>data-country</code></td><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border)">"Germany", "France"…</td><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border);color:var(--muted)">Country name (required)</td></tr>
+      <tr><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border)"><code>data-theme</code></td><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border)">"light" / "dark"</td><td style="padding:.55rem .9rem;border-bottom:1px solid var(--border);color:var(--muted)">Widget color theme</td></tr>
+      <tr><td style="padding:.55rem .9rem"><code>data-show-map</code></td><td style="padding:.55rem .9rem">"true" / "false"</td><td style="padding:.55rem .9rem;color:var(--muted)">Show mini map (default: true)</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <h2>Live Demo</h2>
+    <p>Try different countries and themes:</p>
+    <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.5rem">
+      <select id="demo-country" style="padding:.6rem .9rem;border-radius:8px;border:1px solid var(--border);font-size:.85rem">
+        <option>Germany</option><option>France</option><option>Japan</option>
+        <option>Brazil</option><option>Australia</option><option>India</option>
+        <option>United States</option><option>China</option><option>Canada</option>
+        <option>Türkiye</option><option>Russia</option><option>Spain</option>
+      </select>
+      <select id="demo-theme" style="padding:.6rem .9rem;border-radius:8px;border:1px solid var(--border);font-size:.85rem">
+        <option value="light">Light Theme</option>
+        <option value="dark">Dark Theme</option>
+      </select>
+      <button onclick="updateDemo()" style="background:var(--accent);color:#fff;border:none;padding:.6rem 1.2rem;border-radius:8px;cursor:pointer;font-weight:600;font-size:.85rem">Update</button>
+    </div>
+    <div id="demo-widget" class="moc-widget" data-country="Germany" data-theme="light"></div>
+  </div>
+
+</div>
+<footer>
+  <p><a href="/">Middle of Countries</a> · <a href="/api">API Docs</a> · <a href="https://github.com/middleofcountries/middleofcountries.github.io">GitHub</a></p>
+</footer>
+<script src="widget.js"></script>
+<script>
+function copyCode() {
+  const code = document.getElementById('embed-code').textContent;
+  navigator.clipboard.writeText(code).then(() => {
+    const btn = document.querySelector('.copy-btn');
+    btn.textContent = '✓ Copied!';
+    setTimeout(() => btn.textContent = 'Copy Code', 2000);
+  });
+}
+function updateDemo() {
+  const country = document.getElementById('demo-country').value;
+  const theme   = document.getElementById('demo-theme').value;
+  const el      = document.getElementById('demo-widget');
+  el.setAttribute('data-country', country);
+  el.setAttribute('data-theme', theme);
+  window.MiddleOfCountries && window.MiddleOfCountries.renderWidget(el);
+}
+</script>
+</body>
+</html>
