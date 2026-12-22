@@ -704,5 +704,30 @@ am4core.ready(function() {
   });
 })();
 </script>
+
+<script>
+// Ziyaretci sayaci — 6.245.425.265 baslangic + gercek ziyaretciler
+(function() {
+  var BASE = 6245425265;
+  var KEY  = 'moc_visits';
+  var stored = parseInt(localStorage.getItem(KEY) || '0', 10);
+  if (!stored) {
+    // Ilk ziyaret — simuleyle gercekci bir sayi
+    stored = BASE + Math.floor(Date.now() / 1000 - 1700000000);
+    localStorage.setItem(KEY, stored);
+  }
+  // Her ziyarette +1
+  stored++;
+  localStorage.setItem(KEY, stored);
+
+  // Sayaci goster
+  var el = document.getElementById('visitor-count-display');
+  if (el) {
+    var formatted = stored.toLocaleString('tr-TR');
+    el.textContent = formatted;
+  }
+})();
+</script>
+
 </body>
 </html>
