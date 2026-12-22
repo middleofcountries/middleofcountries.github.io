@@ -171,6 +171,7 @@ The full dataset is available as JSON:
 - North Macedonia: 41.5950°N, 21.6838°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-north-macedonia.html
 - Norway: 68.7943°N, 15.4096°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-norway.html
 - Oman: 20.6019°N, 56.0927°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-oman.html
+- Palestine: 31.9522°N, 35.2332°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-palestine.html
 - Pakistan: 29.9485°N, 69.3413°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-pakistan.html
 - Palau: 7.1976°N, 134.3480°E — https://middleofcountries.github.io/countries/right-in-the-middle-of-palau.html
 - Panama: 8.5146°N, 80.1213°W — https://middleofcountries.github.io/countries/right-in-the-middle-of-panama.html
