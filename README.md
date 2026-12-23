@@ -379,7 +379,7 @@ For commercial use: middleofcountries@gmail.com
 
 If you use this dataset or interactive map in your research, publications, or GIS projects, please cite it using the permanent Zenodo DOI:
 
-> **Middle of Countries.** (2026). *Middle of Countries: Geographic Centers (Centroids) of All Countries* [Data set]. Zenodo. doi.org/10.5281/zenodo.25569462
+> **Middle of Countries.** (2026). *Middle of Countries: Geographic Centers (Centroids) of All Countries* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25569462
 
 
 
