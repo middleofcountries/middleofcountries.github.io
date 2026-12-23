@@ -372,6 +372,17 @@ For commercial use: middleofcountries@gmail.com
 
 ---
 
+
+## Academic Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25569462.svg)](https://doi.org/10.5281/zenodo.25569462)
+
+If you use this dataset or interactive map in your research, publications, or GIS projects, please cite it using the permanent Zenodo DOI:
+
+> **Middle of Countries.** (2026). *Middle of Countries: Geographic Centers (Centroids) of All Countries* [Data set]. Zenodo. doi.org/10.5281/zenodo.25569462
+
+
+
 ### Keywords
 
 `geography` `geographic-center` `centroid` `world-map` `interactive-map` `coordinates`
