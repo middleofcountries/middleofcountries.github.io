@@ -1,19 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this dataset or interactive map in your research, please cite it as below."
+message: "If you use this data, please cite it as below."
 title: "Middle of Countries: Geographic Centers (Centroids) of All Countries"
-version: 1.0.0
-doi: 10.5281/zenodo.25569462
-date-released: 2026-12-23
 authors:
   - name: "Middle of Countries"
+doi: "10.5281/zenodo.25569462"
+date-released: "2026-12-23"
 url: "https://middleofcountries.github.io"
 repository-code: "https://github.com/middleofcountries/middleofcountries.github.io"
+license: MIT
 keywords:
-  - geographic-center
+  - geographic center
   - centroid
-  - gis
-  - cartography
-  - geojson
-  - wgs84
-  - open-data
-license: CC-BY-4.0
+  - countries
+  - coordinates
+  - WGS84
+  - open data
+  - GIS
